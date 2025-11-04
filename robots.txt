@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.disaasociados.com/sitemap.xml
+
+# Crawl-delay para evitar sobrecarga del servidor
+Crawl-delay: 1
+
+# Permitir acceso a recursos estáticos
+Allow: /img/
+Allow: /css/
+Allow: /js/
+Allow: /styles.css
+Allow: /script.js
+
+# Bloquear archivos de configuración y temporales
+Disallow: /.htaccess
+Disallow: /config/
+Disallow: /tmp/
+Disallow: /logs/
+Disallow: /*.log$
+
+# Permitir bots específicos
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
